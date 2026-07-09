@@ -18,8 +18,11 @@ Shared contracts for vaults, entities, branching graphs, runtime packages, and v
 
 - https://github.com/Everendforge/worldnotion
 - https://github.com/Everendforge/pathbranching
+- https://github.com/Everendforge/everend-compendium
 
 WorldNotion is the worldbuilding vault app. PathBranching is the visual branching narrative editor.
+
+Everend Compendium is a standalone static-site generator and public reader. It consumes the portable vault plus a deliberately limited editorial projection of saved PathBranching stories; it never writes authoring data and never publishes interactive logic.
 
 Both apps should continue to own their product areas and expose public integration surfaces for the future suite. The suite should consume those surfaces by compatible release or pinned commit, not by assuming every latest development change is immediately suite-safe.
 

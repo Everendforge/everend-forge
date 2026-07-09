@@ -50,6 +50,15 @@
 - Share one active universe folder across both pages by default.
 - Pin WorldNotion and PathBranching by compatible version or commit when integrating, rather than tracking moving development branches automatically.
 
+## 0.7 Everend Compendium
+
+- Publish a standalone static-site generator that reads an Everend vault without changing it.
+- Render a book-like public wiki with searchable canon entries, backlinks, and editorial PathBranching scenes.
+- Configure branding, theme, navigation, and publication statuses through portable `.everend/compendium.yaml` metadata.
+- Export a portable Markdown bundle alongside static HTML for third-party wiki migration.
+- Keep PathBranching conditions, choices, variables, graph state, and other executable data out of public output.
+- Integrate a compatible, pinned Compendium release into the future Suite as a read-only workspace page.
+
 ## Later
 
 - Godot plugin.

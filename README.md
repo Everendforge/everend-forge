@@ -18,6 +18,7 @@ The suite is built around an open format rather than a single app. Canon lives i
 - [spec](https://github.com/Everendforge/spec): shared contracts for vaults, branching graphs, runtime packages, and validation reports.
 - [worldnotion](https://github.com/Everendforge/worldnotion): desktop worldbuilding vault app.
 - [pathbranching](https://github.com/Everendforge/pathbranching): visual branching narrative editor.
+- [everend-compendium](https://github.com/Everendforge/everend-compendium): static, public reading compendium for vault canon and editorial story scenes.
 - [plugins](https://github.com/Everendforge/plugins): runtime plugin coordination and engine adapter roadmap.
 
 ## Principles

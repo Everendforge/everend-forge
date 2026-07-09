@@ -17,6 +17,10 @@
       "path": "../pathbranching"
     },
     {
+      "name": "Everend Compendium",
+      "path": "../everend-compendium"
+    },
+    {
       "name": "Plugins",
       "path": "../plugins"
     }
