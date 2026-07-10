@@ -10,15 +10,15 @@ This repository is documentation-first during foundation work. After WorldNotion
 
 ## Spec
 
-- https://github.com/Everendforge/spec
+- https://github.com/Everendforge/specs
 
 Shared contracts for vaults, entities, branching graphs, runtime packages, and validation reports.
 
 ## Apps
 
-- https://github.com/Everendforge/worldnotion
-- https://github.com/Everendforge/pathbranching
-- https://github.com/Everendforge/everend-compendium
+- https://github.com/Everendforge/ef-worldnotion
+- https://github.com/Everendforge/ef-pathbranching
+- https://github.com/Everendforge/ef-compendium
 
 WorldNotion is the worldbuilding vault app. PathBranching is the visual branching narrative editor.
 
@@ -28,6 +28,6 @@ Both apps should continue to own their product areas and expose public integrati
 
 ## Runtime adapters
 
-- https://github.com/Everendforge/plugins
+- https://github.com/Everendforge/aux-plugins
 
 Shared runtime adapter roadmap. Engine-specific repos may split out later.
