@@ -1,6 +1,21 @@
-# Everend Forge
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/everend-forge-logo-on-dark.png">
+    <img src="assets/everend-forge-logo-on-light.png" width="140" alt="Everend Forge mark">
+  </picture>
+</p>
 
-Everend Forge is an open source narrative creation suite for portable worldbuilding, branching narrative design, and engine runtime integration.
+<h1 align="center">Everend Forge</h1>
+<p align="center">
+  An open source narrative creation suite for portable worldbuilding,<br />
+  branching narrative design, and engine runtime integration.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/docs-CC%20BY%204.0-blue.svg" alt="Docs license CC BY 4.0">
+  <img src="https://img.shields.io/badge/code-MIT%20OR%20Apache--2.0-blue.svg" alt="Code license MIT OR Apache-2.0">
+  <img src="https://img.shields.io/badge/model-open%20core-0a0e1a.svg" alt="Open core model">
+</p>
 
 The suite is built around an open format rather than a single app. Canon lives in Markdown vaults, interactive stories export to JSON/YAML runtime packages, and engine plugins consume those packages without depending on authoring tools.
 
@@ -15,10 +30,22 @@ The suite is built around an open format rather than a single app. Canon lives i
 
 ## Repositories
 
+<table>
+<tr>
+<td width="72" align="center"><img src="assets/worldnotion-icon.png" width="56" alt=""></td>
+<td><a href="https://github.com/Everendforge/ef-worldnotion"><b>EF Worldnotion</b></a><br />Desktop worldbuilding vault app.</td>
+</tr>
+<tr>
+<td width="72" align="center"><img src="assets/pathbranching-icon.png" width="56" alt=""></td>
+<td><a href="https://github.com/Everendforge/ef-pathbranching"><b>EF Pathbranching</b></a><br />Visual branching narrative editor.</td>
+</tr>
+<tr>
+<td width="72" align="center"><img src="assets/everend-compendium-icon.png" width="56" alt=""></td>
+<td><a href="https://github.com/Everendforge/ef-compendium"><b>EF Compendium</b></a><br />Static, public reading compendium for vault canon and editorial story scenes.</td>
+</tr>
+</table>
+
 - [Specs](https://github.com/Everendforge/specs): shared contracts for vaults, branching graphs, runtime packages, and validation reports.
-- [EF Worldnotion](https://github.com/Everendforge/ef-worldnotion): desktop worldbuilding vault app.
-- [EF Pathbranching](https://github.com/Everendforge/ef-pathbranching): visual branching narrative editor.
-- [EF Compendium](https://github.com/Everendforge/ef-compendium): static, public reading compendium for vault canon and editorial story scenes.
 - [Aux Plugins](https://github.com/Everendforge/aux-plugins): runtime plugin coordination and engine adapter roadmap.
 
 ## Principles
