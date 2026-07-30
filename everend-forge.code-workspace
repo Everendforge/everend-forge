@@ -6,23 +6,31 @@
     },
     {
       "name": "Spec",
-      "path": "../spec"
+      "path": "../everend-forge-specs"
     },
     {
       "name": "WorldNotion",
-      "path": "../worldnotion"
+      "path": "../everend-forge-worldnotion"
     },
     {
       "name": "PathBranching",
-      "path": "../pathbranching"
+      "path": "../everend-forge-pathbranching"
     },
     {
       "name": "Everend Compendium",
-      "path": "../everend-compendium"
+      "path": "../everend-forge-compendium"
     },
     {
       "name": "Plugins",
-      "path": "../plugins"
+      "path": "../everend-forge-plugins"
+    },
+    {
+      "name": "Demworld",
+      "path": "../everend-forge-demworld"
+    },
+    {
+      "name": "Everend Forge Suite",
+      "path": "../everend-forge-suite"
     }
   ],
   "settings": {}

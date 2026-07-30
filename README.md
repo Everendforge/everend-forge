@@ -33,20 +33,20 @@ The suite is built around an open format rather than a single app. Canon lives i
 <table>
 <tr>
 <td width="72" align="center"><img src="assets/worldnotion-icon.png" width="56" alt=""></td>
-<td><a href="https://github.com/Everendforge/ef-worldnotion"><b>EF Worldnotion</b></a><br />Desktop worldbuilding vault app.</td>
+<td><a href="https://github.com/SoleipDreams/everend-forge-worldnotion"><b>EF Worldnotion</b></a><br />Desktop worldbuilding vault app.</td>
 </tr>
 <tr>
 <td width="72" align="center"><img src="assets/pathbranching-icon.png" width="56" alt=""></td>
-<td><a href="https://github.com/Everendforge/ef-pathbranching"><b>EF Pathbranching</b></a><br />Visual branching narrative editor.</td>
+<td><a href="https://github.com/SoleipDreams/everend-forge-pathbranching"><b>EF Pathbranching</b></a><br />Visual branching narrative editor.</td>
 </tr>
 <tr>
 <td width="72" align="center"><img src="assets/everend-compendium-icon.png" width="56" alt=""></td>
-<td><a href="https://github.com/Everendforge/ef-compendium"><b>EF Compendium</b></a><br />Static, public reading compendium for vault canon and editorial story scenes.</td>
+<td><a href="https://github.com/SoleipDreams/everend-forge-compendium"><b>EF Compendium</b></a><br />Static, public reading compendium for vault canon and editorial story scenes.</td>
 </tr>
 </table>
 
-- [Specs](https://github.com/Everendforge/specs): shared contracts for vaults, branching graphs, runtime packages, and validation reports.
-- [Aux Plugins](https://github.com/Everendforge/aux-plugins): runtime plugin coordination and engine adapter roadmap.
+- [Specs](https://github.com/SoleipDreams/everend-forge-specs): shared contracts for vaults, branching graphs, runtime packages, and validation reports.
+- [Aux Plugins](https://github.com/SoleipDreams/everend-forge-plugins): runtime plugin coordination and engine adapter roadmap.
 
 ## Principles
 
