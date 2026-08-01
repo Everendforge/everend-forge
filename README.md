@@ -68,3 +68,7 @@ If you clone all Everend Forge repositories as sibling folders, open [everend-fo
 ## License
 
 This portal repository is documentation-first. Documentation is licensed under CC BY 4.0. Code snippets and future code in this repository should use MIT OR Apache-2.0 unless stated otherwise.
+
+## Support
+
+If Everend Forge is useful to you, you can support its development on [Ko-fi](https://ko-fi.com/heinzdbv).
