@@ -1,9 +1,8 @@
 # License
 
-Documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Documentation, guides, and original prose in this portal are licensed under CC BY 4.0. Source code and snippets are licensed under either MIT or Apache-2.0, at your option. Third-party materials and Everend brand assets retain their own terms.
 
-You may share and adapt the documentation as long as appropriate credit is given.
+See LICENSE-MIT and LICENSE-APACHE for source code and LICENSE-CC-BY-4.0 for documentation and original prose. Preserve required copyright and license notices when redistributing.
 
-License text: https://creativecommons.org/licenses/by/4.0/
+See TRADEMARKS.md for the separate Everend brand policy.
 
-Code snippets and future code in this repository should be licensed under either MIT OR Apache-2.0 unless a file states otherwise.
